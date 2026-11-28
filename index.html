@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FakeStoreProduct</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>FakeStoreProduct</h2>
+        <button id="fetchBtn">Fetch Products</button>
+    </nav>
+
+    <div class="container">
+
+        <h1>Product Catalog</h1>
+        <p>Explore our latest collection</p>
+
+        <div class="filter-section">
+            <select id="categoryFilter" disabled>
+                <option value="all">All Categories</option>
+            </select>
+        </div>
+
+        <p id="message"></p>
+
+        <div id="productsContainer" class="products-grid"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
